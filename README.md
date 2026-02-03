@@ -218,8 +218,3 @@ GROUP BY shift;
 This Retail Sales SQL project demonstrates the practical use of SQL for real-world data analysis. Starting from database creation and data cleaning, the project progresses through exploratory analysis, aggregations, and advanced queries using CTEs and window functions.
 
 Through this analysis, key business insights such as top-performing categories, high-value customers, monthly sales trends, and time-based order patterns were identified. The project highlights the ability to work with structured data, handle data quality issues, and write optimized, readable SQL queries.
-
-Overall, this project reflects strong foundational skills in MySQL, data analysis, and problem-solving, making it a solid portfolio project for Data Analyst / Business Analyst roles.
----
-
-

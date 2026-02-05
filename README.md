@@ -4,7 +4,6 @@
 
 This project analyzes **retail sales data** using **MySQL** to extract meaningful business insights such as sales trends, customer behavior, category performance, and time-based patterns.
 
-The project is designed as a **portfolio SQL project** suitable for GitHub, interviews, and data analyst practice.
 
 ---
 
